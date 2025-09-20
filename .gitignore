@@ -1,0 +1,10 @@
+# Ignore dependencies
+node_modules/
+
+# Ignore Playwright test artifacts
+test-results/
+playwright-report/
+blob-report/
+
+# Optional: ignore lockfile
+package-lock.json
